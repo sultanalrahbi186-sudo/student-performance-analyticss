@@ -1,0 +1,11 @@
+ Input student_scores
+ Set weak_count = 0
+ For each score in student_scores:
+      If score < 50:
+         weak_count = weak_count + 1
+      Else:
+         continue
+ If weak_count > 0:
+      Print “Weak areas need improvement”
+Else:
+      Print “No weak subjects”
